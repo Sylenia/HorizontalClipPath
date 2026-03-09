@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="canonical" href="https://syleniainc.com/demos/HorizontalClipPath/index.html">
+  
+  <!-- Title and Description -->
+  <title>ScrollTrigger with Video — Chrome Changes You Collection | Sylenia Inc.</title>
+  <meta name="description" content="Interactive ScrollTrigger demo featuring video backgrounds and smooth clip-path transitions. Explore cyberpunk-inspired themes with advanced GSAP animations.">
+  <meta name="author" content="Csaba Farkas - Sylenia Inc.">
+  <meta name="referrer" content="no-referrer-when-downgrade">
+  <meta name="robots" content="index, follow">
+  
+  <!-- Favicons -->
+  <link rel="icon" type="image/png" href="../../favicon-96x96.png" sizes="96x96" />
+  <link rel="shortcut icon" href="../../favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png" />
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:title" content="ScrollTrigger with Video — Interactive Demo">
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://syleniainc.com/sylenia_og_image.jpg">
+  <meta property="og:url" content="https://syleniainc.com/demos/HorizontalClipPath/index.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:description" content="ScrollTrigger demo with video backgrounds, smooth transitions, and cyberpunk-inspired themes.">
+  <meta property="og:site_name" content="Sylenia Inc.">
+  <meta name="twitter:image:alt" content="ScrollTrigger Video Demo by Sylenia Inc.">
+  
+  <!-- Keywords -->
+  <meta name="keywords" content="GSAP ScrollTrigger, Video backgrounds, Clip-path animation, Lenis smooth scroll, Web animation, Interactive demo, Sylenia Inc demos">
+  
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CreativeWork",
+    "name": "ScrollTrigger with Video — Interactive Demo",
+    "description": "Interactive ScrollTrigger demo featuring video backgrounds with smooth clip-path transitions and cyberpunk-inspired themes",
+    "author": {
+      "@type": "Person",
+      "name": "Csaba Farkas",
+      "jobTitle": "Full-Stack Developer, Cybersecurity Specialist",
+      "url": "https://syleniainc.com",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Sylenia Inc."
+      }
+    },
+    "url": "https://syleniainc.com/demos/HorizontalClipPath/index.html",
+    "image": "https://syleniainc.com/sylenia_og_image.jpg",
+    "keywords": "GSAP, ScrollTrigger, video, clip-path, animation, Lenis"
+  }
+  </script>
+  
+  <link href="css/index2.css" rel="stylesheet" type="text/css">
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin="anonymous">
+</head>
+
+<body>
+  <a href="https://syleniainc.com/demo-hub" rel="noopener"
+    class="button_reference fix-bottom-left">
+    <div>More <strong>Demos</strong></div>
+  </a>
+  <div class="demo-switcher">
+    <span class="demo-switcher__label">ClipPath Layouts:</span>
+    <a href="index.html" class="demo-switcher__item">1</a>
+    <span class="demo-switcher__item demo-switcher__item--current">2</span>
+    <a href="index3.html" class="demo-switcher__item">3</a>
+  </div>
+  <nav class="nav">
+    <div class="nav_top-wrapper">
+      <div class="nav_top">
+        <a href="https://syleniainc.com" class="nav_link">SYLENIA</a>
+        <a href="mailto:info@syleniainc.com" class="nav_link">CONTACT</a>
+      </div>
+      <div class="nav_top-line"></div>
+    </div>
+  </nav>
+  <section class="hero_section sticky">
+    <div class="hero_container">
+      <div class="footer_image-wrapper">
+        <img src="images/HERO.webp" loading="lazy" alt="hero" class="hero_image">
+      </div>
+      <div class="hero_text">
+        <div>Just<br><span class="color-0">sync </span>it.</div>
+      </div>
+    </div>
+  </section>
+  <section class="work_section" data-work="section">
+    <div class="work_container">
+      <div class="work_item" data-work="item">
+        <div class="work_image-wrapper">
+          <img src="images/SCARLETT3.webp" loading="lazy" alt="Photo 3" class="work_image" data-work="image">
+        </div>
+        <div class="work_item-wrapper">
+          <div class="work_video-wrapper">
+            <div class="work_video-container" data-work="video">
+              <div data-video-urls="videos/scarlett3.mp4"
+                data-autoplay="true" data-loop="true" data-wf-ignore="true" class="work_video">
+                <video id="72752c46-2c48-d7fb-f58f-c7c49c514971-video" autoplay="" loop=""
+                  style="filter: contrast(1.4) saturate(1.8) hue-rotate(280deg) brightness(1.1);" muted=""
+                  playsinline="" data-wf-ignore="true" data-object-fit="cover">
+                  <source src="videos/scarlett3.mp4" data-wf-ignore="true">
+                </video>
+              </div>
+            </div>
+            <div class="work_video-container" data-work="video">
+              <div data-video-urls="videos/scarlett3.mp4"
+                data-autoplay="true" data-loop="true" data-wf-ignore="true" class="work_video">
+                <video autoplay="" loop=""
+                  style="filter: hue-rotate(90deg) saturate(2.0) contrast(1.35) brightness(0.95);" muted=""
+                  playsinline="" data-wf-ignore="true" data-object-fit="cover">
+                  <source src="videos/scarlett3.mp4" data-wf-ignore="true">
+                </video>
+              </div>
+            </div>
+            <div class="work_video-container" data-work="video">
+              <div data-video-urls="videos/scarlett3.mp4"
+                data-autoplay="true" data-loop="true" data-wf-ignore="true" class="work_video">
+                <video autoplay="" loop=""
+                  style="filter: hue-rotate(200deg) saturate(1.6) contrast(1.45) brightness(0.85) sepia(0.2);"
+                  muted="" playsinline="" data-wf-ignore="true" data-object-fit="cover">
+                  <source src="videos/scarlett3.mp4" data-wf-ignore="true">
+                </video>
+              </div>
+            </div>
+          </div>
+          <div class="work_text">
+            <div class="work_text-title">
+              <div class="line-wrapper">
+                <div class="line" data-line>CYBERSPACE</div>
+              </div>
+              <div class="line-wrapper">
+                <div class="line" data-line><span class="color-1">SAVED </span>YOU</div>
+              </div>
+            </div>
+            <div class="work-text-subtitle">
+              <div class="line-wrapper">
+                <div class="line" data-line>Data and Grid</div>
+              </div>
+              <div class="line-wrapper">
+                <div class="line" data-line>Wire and Stream</div>
+              </div>
+              <div class="line-wrapper">
+                <div class="line" data-line>Code and Light</div>
+              </div>
+              <div class="line-wrapper">
+                <div class="line" data-line>Node and Route</div>
+              </div>
+              <div class="line-wrapper">
+                <div class="line" data-line>Bit and Byte</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="work_item-overlay" data-work="item-overlay"></div>
+      </div>
+      <div class="work_item" data-work="item">
+        <div class="work_image-wrapper">
+          <img src="images/PURPLE.webp" loading="lazy" alt="Photo 2" class="work_image" data-work="image">
+        </div>
+        <div class="work_item-wrapper">
+          <div class="work_video-wrapper">
+            <div class="work_video-container" data-work="video">
+              <div data-video-urls="videos/purple1.mp4"
+                data-autoplay="true" data-loop="true" data-wf-ignore="true" class="work_video">
+                <video autoplay="" loop="" muted=""
+                  playsinline="" data-wf-ignore="true" data-object-fit="cover">
+                  <source src="videos/purple1.mp4" data-wf-ignore="true">
+                </video>
+              </div>
+            </div>
+            <div class="work_video-container" data-work="video">
+              <div data-video-urls="videos/purple2.mp4"
+                data-autoplay="true" data-loop="true" data-wf-ignore="true" class="work_video">
+                <video autoplay="" loop="" muted=""
+                  playsinline="" data-wf-ignore="true" data-object-fit="cover">
+                  <source src="videos/purple2.mp4" data-wf-ignore="true">
+                </video>
+              </div>
+            </div>
+            <div class="work_video-container" data-work="video">
+              <div data-video-urls="videos/purple3.mp4"
+                data-autoplay="true" data-loop="true" data-wf-ignore="true" class="work_video">
+                <video autoplay="" loop="" muted=""
+                  playsinline="" data-wf-ignore="true" data-object-fit="cover">
+                  <source src="videos/purple3.mp4" data-wf-ignore="true">
+                </video>
+              </div>
+            </div>
+          </div>
+          <div class="work_text">
+            <div class="work_text-title">
+              <div class="line-wrapper">
+                <div class="line" data-line>CHROME</div>
+              </div>
+              <div class="line-wrapper">
+                <div class="line" data-line><span class="color-2">CHANGES </span>YOU</div>
+              </div>
+            </div>
+            <div class="work-text-subtitle">
+              <div class="line-wrapper">
+                <div class="line" data-line>Tech and Heal</div>
+              </div>
+              <div class="line-wrapper">
+                <div class="line" data-line>Code and True</div>
+              </div>
+              <div class="line-wrapper">
+                <div class="line" data-line>Link and Heart</div>
+              </div>
+              <div class="line-wrapper">
+                <div class="line" data-line>Sync and Light</div>
+              </div>
+              <div class="line-wrapper">
+                <div class="line" data-line>Pulse and Peace</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="work_item-overlay" data-work="item-overlay"></div>
+      </div>
+      <div class="work_item" data-work="item">
+        <div class="work_image-wrapper">
+          <img src="images/SCARLETT2.webp" loading="lazy" alt="Photo 1" class="work_image" data-work="image">
+        </div>
+        <div class="work_item-wrapper">
+          <div class="work_video-wrapper">
+            <div class="work_video-container" data-work="video">
+              <div data-video-urls="videos/desert1.mp4"
+                data-autoplay="true" data-loop="true" data-wf-ignore="true" class="work_video">
+                <video autoplay="" loop="" muted=""
+                  playsinline="" data-wf-ignore="true" data-object-fit="cover">
+                  <source src="videos/desert1.mp4" data-wf-ignore="true">
+                </video>
+              </div>
+            </div>
+            <div class="work_video-container" data-work="video">
+              <div data-video-urls="videos/desert2.mp4"
+                data-autoplay="true" data-loop="true" data-wf-ignore="true" class="work_video">
+                <video autoplay="" loop="" muted=""
+                  playsinline="" data-wf-ignore="true" data-object-fit="cover">
+                  <source src="videos/desert2.mp4" data-wf-ignore="true">
+                </video>
+              </div>
+            </div>
+            <div class="work_video-container" data-work="video">
+              <div data-video-urls="videos/desert3.mp4"
+                data-autoplay="true" data-loop="true" data-wf-ignore="true" class="work_video">
+                <video autoplay="" loop="" muted=""
+                  playsinline="" data-wf-ignore="true" data-object-fit="cover">
+                  <source src="videos/desert3.mp4" data-wf-ignore="true">
+                </video>
+              </div>
+            </div>
+          </div>
+          <div class="work_text">
+            <div class="work_text-title">
+              <div class="line-wrapper">
+                <div class="line" data-line>DATA</div>
+              </div>
+              <div class="line-wrapper">
+                <div class="line" data-line><span class="color-3">INSPIRES </span>YOU</div>
+              </div>
+            </div>
+            <div class="work-text-subtitle">
+              <div class="line-wrapper">
+                <div class="line" data-line>Data and Life</div>
+              </div>
+              <div class="line-wrapper">
+                <div class="line" data-line>Code and Page</div>
+              </div>
+              <div class="line-wrapper">
+                <div class="line" data-line>Scan and Rise</div>
+              </div>
+              <div class="line-wrapper">
+                <div class="line" data-line>Byte and Voice</div>
+              </div>
+              <div class="line-wrapper">
+                <div class="line" data-line>Node and Mind</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="work_item-overlay" data-work="item-overlay"></div>
+      </div>
+    </div>
+  </section>
+  <section class="footer_section">
+    <div class="footer_container">
+      <div class="footer_image-wrapper">
+        <img src="images/FOOTER.webp" loading="lazy" alt="footer" class="footer_image">
+      </div>
+      <div class="footer_text">
+        <div>YOU<br><span class="color-0">syncED </span>it.</div>
+      </div>
+    </div>
+  </section>
+  <script src="js/gsap.min.js"></script>
+  <script src="js/ScrollTrigger.min.js"></script>
+  <script src="js/lenis.min.js"></script>
+  <script src="js/index2.js"></script>
+</body>
+
+</html>
